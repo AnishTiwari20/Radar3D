@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/open.svg</file>
+        <file>icons/add.svg</file>
+        <file>icons/clear.svg</file>
+        <file>icons/fit.svg</file>
+        <file>icons/iso.svg</file>
+        <file>icons/top.svg</file>
+        <file>icons/front.svg</file>
+        <file>icons/right.svg</file>
+        <file>icons/part.svg</file>
+        <file>icons/dimensions.svg</file>
+        <file>icons/mesh.svg</file>
+        <file>icons/location.svg</file>
+        <file>icons/focus.svg</file>
+        <file>icons/close.svg</file>
+        <file>icons/rotate3d.svg</file>
+    </qresource>
+</RCC>
